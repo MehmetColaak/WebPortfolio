@@ -5,7 +5,7 @@
     "title": "Ars Electronica Festival Alles Immer Offen",
     "year": "2025",
     "role": "Sound Artist, Sound Editor",
-    "description": "Alles Immer Offen' (Everything Always Open) is a collaborative project within the Ars Electronica Festival framework, emphasizing open-source culture, accessibility, and community-driven artistic practices. The project explores how digital tools and open platforms can democratize creative expression. As Sound Artist and Sound Editor for this 2025 project, he designed immersive soundscapes and edited audio content that enhanced the interactive elements of the installation, creating an auditory experience that complemented the project's themes of openness and digital accessibility.",
+    "description": "Alles Immer Offen (Everything Always Open) was a collaborative project at the Ars Electronica Festival 2025 about open-source culture, accessibility and community-driven art. He designed the soundscapes for the installation and edited its audio.",
     "images": [
       "./images/AllesImmerOffenI.webp",
       "./images/AllesImmerOffenII.webp"
@@ -23,7 +23,7 @@
     "title": "Ars Electronica Festival Campus Exhibition",
     "year": "2025",
     "role": "Artist, Production Coordinator",
-    "description": "Ars Electronica is an important festival for art, technology, and society, held annually in Linz. The Campus Exhibition showcases projects from universities all around the world, exploring themes of digital innovation and interactive media. In the 2025 festival, he served dual roles as both exhibiting artist and production coordinator, presenting his interactive sound installation 'Embracing Sphere' while managing technical coordination and exhibition logistics for multiple student projects. 'Embracing Sphere' is an immersive audio installation that creates a spatial sound environment where visitors can interact with spatial audio through an audio-tactile seat. The installation utilizes binaural sound mixing and voice coil actuators (bass shakers) to convey an audio-tactile story that reacts to human presence, creating an intimate dialogue between the participant and the sonic environment. The work explores themes of panic and acceptance, drawing inspiration from the renowned film Blade Runner and the mythical place called Tannhäuser Gate.",
+    "description": "The Ars Electronica Campus Exhibition shows student projects from universities around the world. In 2025 he exhibited his master's thesis installation, Embracing Sphere, and worked as production coordinator, handling technical coordination and logistics for several student projects. Embracing Sphere is an audio-tactile seat that tells an eight-minute story through binaural sound and vibration, with no visuals. A light sensor notices when someone sits down, and bass shakers carry a haptic signal filtered below 80 Hz. The story deals with panic and acceptance and takes its cue from Blade Runner and the Tannhäuser Gate.",
     "images": [
       "./images/PHR_Ars.webp",
       "./images/ARS_Festival_EmbracingSphere.webp",
@@ -47,7 +47,7 @@
     "title": "Rundgang Post-Human Resources",
     "year": "2025",
     "role": "Production Assistant",
-    "description": "Rundgang' is the annual graduation exhibition at the University of Art and Design Linz, showcasing student works from various departments. The 'Post-Human Resources' theme explores the intersection of technology, humanity, and artistic expression in contemporary digital culture. As Production Assistant for Rundgang 2025, he contributed to the technical setup, coordination of exhibition spaces, and support for interactive media installations throughout the event.",
+    "description": "Rundgang is the annual graduation exhibition of the University of Art and Design Linz, with work from many departments. The 2025 theme was Post-Human Resources. As production assistant he helped with the technical setup, coordinated exhibition spaces and supported the interactive media installations.",
     "images": [
       "./images/PHR_Rundgang.webp"
     ],
@@ -57,9 +57,9 @@
     "section": "exhibitions",
     "featured": true,
     "title": "Ars Electronica Festival Sound Campus 'Sonic Fever' Audio Walk",
-    "year": "2025",
+    "year": "2024",
     "role": "Artist",
-    "description": "The audio walk was developed during the course 'Wave Forms Words,' coordinated by Andreea Vladut. Structured in three parts, with a focus on memory and counter-narrative perspectives, the audio walk will present an altered environment where the gaze shifts to more-than-human agencies and history is presented through a shared collective view. The city will be perceived collectively, offering alternative perspectives on seeing and understanding the city that is re-appropriated and reclaimed by collective voices. Artists: AmiRali Bashiri, Çağla Gillis, I-ID, Mehmet Çolak, Milena Stępień, Sashe Urdovski",
+    "description": "An audio walk made in the course Wave Forms Words, coordinated by Andreea Vladut, and presented at the Ars Electronica Festival Sound Campus 2024. Its three parts deal with memory and counter-narratives: the walk turns attention to more-than-human agencies and tells the city's history through a shared, collective voice. Group work by AmiRali Bashiri, Çağla Gillis, I-ID, Mehmet Çolak, Milena Stępień and Sashe Urdovski.",
     "images": [
       "./images/SoundCampus.webp",
       "./images/audiowalk1.webp",
@@ -86,7 +86,7 @@
     "title": "Sankt Interface",
     "year": "2025",
     "role": "Artist",
-    "description": "'Sankt Interface' is an artistic project organized by Interface Cultures which serves also as the annual celebration of our department. At Sankt Interface, academic conferences, artistic performances, exhibitions, concerts and a “Computer Mouse Award” conform a celebration transforming into a happening in which students, professors, and friends of Interface Cultures participate at the same level.",
+    "description": "Sankt Interface is the annual celebration of the Interface Cultures department, organised as an art project. Talks, performances, exhibitions, concerts and the Computer Mouse Award turn it into a happening where students, professors and friends of the department take part as equals. He took part as an artist.",
     "images": [],
     "links": [
       {
@@ -100,7 +100,7 @@
     "title": "Sankt Interface",
     "year": "2023",
     "role": "Artist",
-    "description": "'Sankt Interface' is an artistic project organized by Interface Cultures which serves also as the annual celebration of our department. At Sankt Interface, academic conferences, artistic performances, exhibitions, concerts and a “Computer Mouse Award” conform a celebration transforming into a happening in which students, professors, and friends of Interface Cultures participate at the same level.",
+    "description": "Sankt Interface is the annual celebration of the Interface Cultures department, organised as an art project. Talks, performances, exhibitions, concerts and the Computer Mouse Award turn it into a happening where students, professors and friends of the department take part as equals. He took part as an artist.",
     "images": [
       "./images/Sankt2023.webp",
       "./images/Sankt2023_eas1.webp",
@@ -121,7 +121,7 @@
     "title": "IC Bright Night",
     "year": "2024",
     "role": "Artist",
-    "description": "IC Bright Night was an experimental electronic music event at ABPU Sonic Lab in Linz, showcasing interactive audiovisual projects from Andreas Weixler's Interface Cultures class, featuring live coding, real-time sound synthesis. With the Sonic Lab's 24-speaker surround system, the program included a playful reimagining of Stockhausen's Helicopter Quartet. Performed by Andrea Corrardi, Ahmed Jamal, Till Schönwetter, Volkan Dinçer, and him. The piece unfolded in a multiplayer game where four virtual helicopter pilots controlled flight, while he directed the spatialized sound with game inputs.",
+    "description": "An evening of experimental electronic music at the ABPU Sonic Lab in Linz, with interactive audiovisual work from Andreas Weixler's Interface Cultures class: live coding and real-time sound synthesis on the lab's 24-speaker system. The program included a playful take on Stockhausen's Helicopter Quartet, built as a multiplayer game. Four players flew virtual helicopters while he directed the spatial sound from their game inputs. Performed by Andrea Corrardi, Ahmed Jamal, Till Schönwetter, Volkan Dinçer and Mehmet Çolak.",
     "images": [
       "./images/gta_stockhausen.webp",
       "./images/gta_stockhausen2.webp",
@@ -138,8 +138,8 @@
     "section": "performances",
     "title": "Bilgi New Music Festival Electroacoustic Concert",
     "year": "2019",
-    "role": "Artist",
-    "description": "Hosted by Istanbul Bilgi University’s Department of Music, the 10th edition of the Bilgi New Music Festival presents an Electroacoustic Music Concert featuring a wide selection of fixed-media works and live performances. The concert highlights diverse voices in electroacoustic composition, including an electroacoustic work by him. Composers: Kömürcü, Alkan, Kamiloğlu, Kuntman, Kocaoğlu, Hasanova, Çolak, Adalı, Memişoğulları, Özdemir, Dilekçi, Kuman",
+    "role": "Composer",
+    "description": "The 10th Bilgi New Music Festival, hosted by the Department of Music at Istanbul Bilgi University, included an electroacoustic concert of fixed-media works and live performances. One of the pieces was his own electroacoustic composition. Composers: Kömürcü, Alkan, Kamiloğlu, Kuntman, Kocaoğlu, Hasanova, Çolak, Adalı, Memişoğulları, Özdemir, Dilekçi, Kuman.",
     "images": [
       "./images/Bilgi_EK_2019.webp"
     ],
@@ -157,9 +157,9 @@
   {
     "section": "performances",
     "title": "Maçka Elektrikli Müzik Günleri",
-    "year": "2017-2019",
+    "year": "2016-2019",
     "role": "Performer, Production Assistant",
-    "description": "An annual event organized by ITU's Turkish Music State Conservatory / Music Technologies Department / MIAM, focusing on electronic, electroacoustic, and live-electronics music & improvisation.",
+    "description": "A yearly event run by ITU's Turkish Music State Conservatory, its Music Technologies department and MIAM, focused on electronic, electroacoustic and live-electronic music and improvisation. He performed there and worked as a production assistant from 2016 to 2019.",
     "images": [
       "./images/Macka_EMG_II.webp",
       "./images/Macka_EMG_III.webp",
@@ -182,7 +182,7 @@
     "title": "Games for Change Turkiye",
     "year": "2025",
     "role": "Speaker",
-    "description": "At Games for Change Türkiye Festival 2025, Mehmet Çolak from Serin Sound took the stage with his project “Embracing Sphere.” He explored how multi-sensory environmental storytelling can be conveyed through non-visual audio-tactile mediums, presenting an innovative interaction model blending sound and tactile feedback. Using Embracing Sphere, Çolak demonstrated how interactive audio-tactile interfaces can communicate space, atmosphere, and emotion through sensory perception. Unlike traditional storytelling based on dialogue or cutscenes, environmental storytelling positions the environment as a silent narrator, enabling participants to uncover the narrative through exploration.",
+    "description": "At Games for Change Türkiye 2025 he gave a talk on Embracing Sphere and environmental storytelling without visuals. In environmental storytelling the space tells the story instead of dialogue or cutscenes, and people piece it together by exploring. His talk looked at how sound and vibration alone can carry space, atmosphere and emotion, with the audio-tactile seat as the example.",
     "images": [
       "./images/G4C.webp",
       "./images/MehmetColak_G4C.webp"
@@ -199,7 +199,7 @@
     "title": "Journal Club",
     "year": "2025",
     "role": "Researcher",
-    "description": "Journal Club Journal is an independent publication that brings together the latest research conducted by Journal Club students. It is organised as a reading circle covering the relevant journals and conference proceedings in the area of human-computer interaction and media art.",
+    "description": "Journal Club is a reading circle on recent journals and conference papers in human-computer interaction and media art. Its students publish their own research in the Journal Club Journal, an independent publication. He took part as a researcher.",
     "images": [
       "./images/journal_club.webp",
       "./images/journal_club2.webp"
@@ -215,8 +215,8 @@
     "section": "events",
     "title": "Climate Pact Game Jam",
     "year": "2025",
-    "role": "Jammer",
-    "description": "Held in 2025 in Vienna, focusing on climate-themed game development and collaboration organized by European Climate Pact. He participated as jammer, sound designer, and game designer.",
+    "role": "Sound Designer, Game Designer",
+    "description": "A climate-themed game jam in Vienna, organised by the European Climate Pact in 2025. He was sound designer and game designer on his team's game.",
     "images": [
       "./images/climatepactgj.webp"
     ],
@@ -230,9 +230,9 @@
   {
     "section": "events",
     "title": "Global Game Jam",
-    "year": "2017-2020",
-    "role": "Jammer",
-    "description": "A 48-hour international game jam hosted at ODTÜ ATOM with diverse interdisciplinary teams. He contributed as a jammer and sound designer, providing creative soundscapes and effects.",
+    "year": "2016-2020",
+    "role": "Sound Designer",
+    "description": "Global Game Jam is a 48-hour international game jam. From 2016 to 2020 he took part at the ODTÜ ATOM site as sound designer in mixed teams, making the sound effects and soundscapes for their games.",
     "images": [
       "./images/ggj17.webp",
       "./images/ggj18.webp",
@@ -246,7 +246,7 @@
     "title": "Crew Together XR",
     "year": "2025",
     "role": "Sound Designer",
-    "description": "An immersive multiplayer XR experience designed to enhance teamwork and communication through collaborative missions. He crafted dynamic soundscapes and audio elements to support real-time interaction within the experience.",
+    "description": "Crew Together XR, by Polycular, is a multiplayer XR experience where teams practise working and communicating together through shared missions. He was the sound designer and made its soundscapes and audio elements. Client work through Serin Sound.",
     "images": [],
     "links": [
       {
@@ -262,7 +262,7 @@
     "title": "Consumer Electronics Show (CES) 2024",
     "year": "2024",
     "role": "Sound Designer",
-    "description": "For Togg stand at CES 2024, showcasing advanced in-car technology. He designed immersive audio experiences for the vehicle's interactive displays and presentations.",
+    "description": "Togg's stand at CES 2024 showed its in-car technology. He made the audio for the stand's interactive displays and presentations.",
     "images": [
       "./images/CES24.webp"
     ],
@@ -281,9 +281,9 @@
     "section": "commercial",
     "company": "Tilde Sound Art",
     "title": "Social Media Commercials",
-    "year": "2022",
+    "year": "2023-2024",
     "role": "Sound Designer",
-    "description": "Togg launched a series of social media commercials to promote its electric vehicles. He did sound design works in the commercials.",
+    "description": "Sound design for a series of Togg social media commercials promoting its electric cars.",
     "images": [],
     "links": [
       {
@@ -305,8 +305,8 @@
     "company": "Tilde Sound Art",
     "title": "In Car Entertainment",
     "year": "2023",
-    "role": "Sound Designer, Software Developer",
-    "description": "Togg developed an in-car entertainment system for its electric vehicles. He contributed to both sound design and software development, integrating audio features into the system.",
+    "role": "Sound Designer, Audio Integration",
+    "description": "Togg developed an in-car entertainment system for its electric vehicles. He did the sound design and helped integrate the audio into the system.",
     "images": [],
     "links": []
   },
@@ -316,7 +316,7 @@
     "title": "Hyundai IONIQ 5 Launch Event",
     "year": "2022",
     "role": "Sound Designer",
-    "description": "Hyundai introduced the IONIQ 5 electric vehicle at a launch event in Istanbul. He designed surround immersive sound for the event.",
+    "description": "Hyundai launched the IONIQ 5 electric car at an event in Istanbul. He designed the surround sound for the event.",
     "images": [],
     "links": [
       {
@@ -335,7 +335,7 @@
     "title": "Imagina - İBB 100.Yıl Event",
     "year": "2023",
     "role": "Sound Designer",
-    "description": "Imagina produced and organized an event for Istanbul Metropolitan Municipality's annual celebration of the Republic Day of Turkey. He provided sound design services to the event's 40 minute immersive performance.",
+    "description": "Imagina produced Istanbul Metropolitan Municipality's celebration of the 100th anniversary of the Republic of Türkiye. He did the sound design for its 40-minute immersive performance.",
     "images": [],
     "links": [
       {
@@ -354,7 +354,7 @@
     "title": "Imagina - TİSK General Assembly",
     "year": "2023",
     "role": "Sound Designer",
-    "description": "Imagina organized the 28th TISK event. He was responsible for the event's sound design.",
+    "description": "Imagina organised the 28th general assembly of TİSK, the Turkish Confederation of Employer Associations. He did the event's sound design.",
     "images": [],
     "links": [
       {
@@ -370,7 +370,7 @@
     "title": "Artechouse - Beyond the Light",
     "year": "2023",
     "role": "Sound Designer",
-    "description": "Artechouse presented 'Beyond the Light', an immersive art exhibition collaboration with NASA. The installation held at Artechouse in New York, visitors can experience this 360-degree art exhibit that combines advanced technology, captivating visuals, and immersive sound. He designed the exhibition's soundscapes.",
+    "description": "Beyond the Light was a 360-degree exhibition at Artechouse in New York, made in collaboration with NASA. He designed its soundscapes.",
     "images": [
       "./images/artechouse_btl1.webp",
       "./images/artechouse_btl2.webp"
@@ -388,7 +388,7 @@
     "title": "Artechouse - Isekai: Blooming Parallel Worlds",
     "year": "2024",
     "role": "Sound Designer",
-    "description": "Artechouse launched 'Isekai: Blooming Parallel Worlds', an immersive art installation. He designed the auditory experience.",
+    "description": "Isekai: Blooming Parallel Worlds was an immersive art installation at Artechouse. He designed its sound.",
     "images": [
       "./images/artechouse_isekai1.webp",
       "./images/artechouse_isekai2.webp"
@@ -407,7 +407,7 @@
     "title": "Decol.tv - Echoes of Basilica",
     "year": "2022",
     "role": "Sound Designer",
-    "description": "The Basilica Cistern is an ancient underground water reservoir located in Istanbul. He worked as a sound designer for a light show called “Echoes of Basilica” during the Basilica Cistern restoration opening.",
+    "description": "Echoes of Basilica was a light show by Decol for the reopening of the Basilica Cistern, Istanbul's ancient underground reservoir, after its restoration. He was the sound designer.",
     "images": [
       "./images/Basilica_Cistern.webp",
       "./images/basilica_cistern2.webp",
@@ -427,7 +427,7 @@
     "title": "Born Immersive - Forest of Resilience VR",
     "year": "2022",
     "role": "Technical Audio Designer",
-    "description": "Born Immersive developed The Forest of Resilience, a virtual reality game. He served in the project as a technical audio designer, creating, implementing and optimizing the game's auditory elements.",
+    "description": "Forest of Resilience is a VR meditation experience by Born Immersive, available on the Meta Store. As technical audio designer he designed the sound effects, implemented them in Unity, wrote the audio code, and optimised and spatialised the audio. The ambience beds are ambisonic, played through Oculus's ambisonic support in Unity. The team chose ambisonics to use newer spatial audio features on VR headsets, and because the format is not tied to a fixed speaker layout.",
     "images": [
       "./images/FoR.webp"
     ],
@@ -444,7 +444,7 @@
     "title": "Born Immersive - Impulse Dynamics VR",
     "year": "2023",
     "role": "Technical Audio Designer",
-    "description": "Born Immersive developed Impulse Dynamics VR Experience, a virtual reality game. He served in the project as a technical audio designer.",
+    "description": "Impulse Dynamics VR Experience is a virtual reality project by Born Immersive. As technical audio designer he designed the sound effects, implemented them in Unity, and optimised and spatialised the audio.",
     "images": [],
     "links": [
       {
@@ -459,7 +459,7 @@
     "title": "Born Immersive - VATA",
     "year": "2023",
     "role": "Technical Audio Designer, Field Recorder",
-    "description": "Born Immersive developed VATA, a virtual reality game. He served in the project as a technical audio designer and field recorder that captured airplane sound effects on-site.",
+    "description": "VATA is a virtual reality project by Born Immersive. Besides the technical audio work (sound design, implementation in Unity, optimisation and spatialisation), he recorded the airplane sounds on location.",
     "images": [
       "./images/vata.webp"
     ],
@@ -476,7 +476,7 @@
     "title": "Born Immersive - Project Maji",
     "year": "2024",
     "role": "Technical Audio Designer",
-    "description": "Born Immersive developed Project Maji, an awarded virtual reality game. He served as a technical audio designer.",
+    "description": "Project Maji: Waters of Change is a virtual reality project by Born Immersive. The team won the Tribeca X 2024 award for Environmental Impact. He was the technical audio designer: sound design, implementation in Unity, audio code, optimisation and spatialisation.",
     "images": [
       "./images/maji.webp"
     ],
@@ -484,6 +484,10 @@
       {
         "title": "IMDB",
         "url": "https://www.imdb.com/title/tt32649025/"
+      },
+      {
+        "title": "Tribeca X Award (UCF)",
+        "url": "https://communication.ucf.edu/gaim-professor-wins-prestigious-award-at-tribeca-festival/"
       }
     ]
   },
@@ -493,7 +497,7 @@
     "title": "Vadi Sound Effect Libraries",
     "year": "2020-2021",
     "role": "Sound Designer, Field Recorder",
-    "description": "A set of sound effect libraries I designed and edited for Vadi Sound between 2020 and 2021. The packs cover a wide range of needs. Gore is for realistic, intense horror sounds. Anime I is a stylized pack with punches, swooshes, and magic. Cinematic Series Vol.1 is built for trailers, films, and games. Shine and Glitter is full of sparkling, magical tones, and Magic adds fantasy and mystical effects. Metal is a set of metallic hits, clangs, and impacts. Cloth covers fabric and clothing movement, and the Impulse Response pack is for spatial design and mixing. I also designed sounds and recorded field material for the wider Vadi Sound Library, a large general purpose collection across genres.",
+    "description": "Sound effect libraries he designed and edited at Vadi Sound in 2020 and 2021: Gore (realistic horror), Anime I (stylised punches, swooshes and magic), Cinematic Series Vol. 1 (trailers, film and games), Shine and Glitter (sparkle and shimmer), Magic (fantasy effects), Metal (hits, clangs and impacts), Cloth (fabric and clothing movement) and Impulse Response (for spatial design and mixing). He also recorded field material for the wider Vadi Sound Library and organised the libraries with the Universal Category System (UCS).",
     "images": [
       "./images/vadi_gore.webp",
       "./images/vadi_anime.webp",
@@ -549,9 +553,9 @@
   {
     "section": "personal",
     "title": "Deconvolution Tool",
-    "year": "",
+    "year": "2024",
     "role": "Developer",
-    "description": "A Python script process 2 signals with the deconvolution of audio signals to extract the impulse response from a recorded audio file using a reference file.",
+    "description": "A Python tool that extracts an impulse response from a recording by deconvolving it with a reference signal.",
     "images": [],
     "links": [
       {
@@ -565,7 +569,7 @@
     "title": "Game of Life Sculpture",
     "year": "",
     "role": "Developer",
-    "description": "This project is inspired by Conway's Game of Life. By instantiating every Game of Life(GoL) cell state in a new vertical layer, It iterates the system that outputs sculpture like objects.",
+    "description": "Based on Conway's Game of Life. Each generation of cells is stacked as a new vertical layer, so the system grows into sculpture-like objects. Made in Unity.",
     "images": [],
     "links": [
       {
@@ -579,7 +583,7 @@
     "title": "Boids with Noise of Linz",
     "year": "",
     "role": "Developer",
-    "description": "Boids algoritm implementation that uses 2D Linz noise map as attaction force.",
+    "description": "A boids flocking simulation in Unity (C#) that uses a 2D noise map of Linz as an attraction force.",
     "images": [],
     "links": [
       {
@@ -593,7 +597,7 @@
     "title": "DIY CD40106 Oscillator & Effect Pedal",
     "year": "",
     "role": "Maker",
-    "description": "'Do it yourself' electronic music equipment projects.",
+    "description": "Homemade electronic music gear: an oscillator built on the CD40106 chip and an effect pedal, documented in two YouTube videos.",
     "images": [
       "./images/diy_electronics1.webp"
     ],
@@ -610,14 +614,18 @@
   },
   {
     "section": "personal",
-    "title": "Stepper Motor Synth",
-    "year": "",
-    "role": "Maker",
-    "description": "This is an Arduino Project that uses A4988 stepper drivers with bipolar stepper motors with midi to serial communication modules developed to play midi files through serial port.",
+    "title": "MidiStepperSynth",
+    "year": "2026",
+    "role": "Developer, Maker",
+    "description": "An open-source C++ library (MIT license) that plays MIDI on stepper motors, using the hardware timers of ESP32 boards. It drives up to 14 motors on an ESP32, takes USB-MIDI on S2 and S3 boards, and has a polyphonic mode. It started as an Arduino project with A4988 drivers that played MIDI files over serial.",
     "images": [
       "./images/motor_synth.webp"
     ],
     "links": [
+      {
+        "title": "GitHub Repo",
+        "url": "https://github.com/MehmetColaak/MidiStepperSynth"
+      },
       {
         "title": "Instagram Highlight",
         "url": "https://www.instagram.com/stories/highlights/18053130362138379/"
@@ -641,7 +649,7 @@
     "title": "Pre(face) Collaboration",
     "year": "2025",
     "role": "Sound Designer",
-    "description": "Pre(face) is an animated short that explores the topic of self-image and internalized beauty standards. He collaborated in this project as a sound designer and used only paper sounds to emphasize the overall feeling of handdrawn short-animation. VIDEO LINK PASSWORD: 'color'",
+    "description": "Pre(face) is an animated short about self-image and internalised beauty standards. He did the sound design using only paper sounds, to match the hand-drawn feel of the animation. Video password: 'color'",
     "images": [
       "./images/Pre(face).webp"
     ],
